@@ -49,6 +49,22 @@ namespace Xai
         /// Converts text into speech audio. The voice_id can be a built-in TTS voice or a custom voice ID.
         /// </summary>
         /// <param name="request"></param>
+        /// <param name="destination">The buffer writer the response body is written to without materializing a byte array.</param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <returns>The number of bytes written to <paramref name="destination"/>.</returns>
+        /// <exception cref="global::Xai.ApiException"></exception>
+        global::System.Threading.Tasks.Task<long> CreateTextToSpeechWriteToAsync(
+
+            global::Xai.CreateTextToSpeechRequest request,
+            global::System.Buffers.IBufferWriter<byte> destination,
+            global::Xai.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Create text-to-speech audio<br/>
+        /// Converts text into speech audio. The voice_id can be a built-in TTS voice or a custom voice ID.
+        /// </summary>
+        /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Xai.ApiException"></exception>
